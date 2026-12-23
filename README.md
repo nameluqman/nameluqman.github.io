@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="photo.jpg" alt="Muhammad Luqman" width="180">
+  <img alt="Muhammad Luqman" width="180">
 </p>
 
 <h1 align="center">Muhammad Luqman</h1>
