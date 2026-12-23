@@ -1,7 +1,3 @@
-<p align="center">
-  <img alt="Muhammad Luqman" width="180">
-</p>
-
 <h1 align="center">Muhammad Luqman</h1>
 
 <p align="center">Web design and front end · AI and computer vision<br>Islamabad, Pakistan</p>
